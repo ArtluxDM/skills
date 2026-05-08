@@ -1,0 +1,28 @@
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python/cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node/cache
+node_modules/
+.pnpm-store/
+
+# Generated skill packages / eval artifacts
+*.skill
+*-workspace/
+evals/**/outputs/
+feedback.json
+benchmark.json
+benchmark.md
+
+# Local-only config
+.env
+.env.*
+!.env.example
+local.config.*

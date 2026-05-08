@@ -1,0 +1,29 @@
+[
+  {
+    "name": "grill-me",
+    "creator": "Matt Pocock",
+    "sourceType": "github",
+    "source": "mattpocock/skills",
+    "sourceUrl": "https://github.com/mattpocock/skills.git",
+    "skillPath": "skills/productivity/grill-me/SKILL.md",
+    "notes": "Imported reference only. Install from upstream instead of vendoring here."
+  },
+  {
+    "name": "skill-creator",
+    "creator": "Anthropic",
+    "sourceType": "github",
+    "source": "anthropics/skills",
+    "sourceUrl": "https://github.com/anthropics/skills.git",
+    "skillPath": "skills/skill-creator/SKILL.md",
+    "notes": "Imported reference only. Upstream copy includes Apache-2.0 licensing."
+  },
+  {
+    "name": "ui-ux-pro-max",
+    "creator": "nextlevelbuilder",
+    "sourceType": "github",
+    "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "sourceUrl": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+    "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+    "notes": "Imported reference only. Install from upstream instead of vendoring here."
+  }
+]
